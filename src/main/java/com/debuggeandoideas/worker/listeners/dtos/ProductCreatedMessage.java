@@ -1,4 +1,4 @@
-package com.debuggeandoideas.erp_lite.persistence.rabbit.dtos;
+package com.debuggeandoideas.worker.listeners.dtos;
 
 import java.math.BigDecimal;
 import java.time.Instant;

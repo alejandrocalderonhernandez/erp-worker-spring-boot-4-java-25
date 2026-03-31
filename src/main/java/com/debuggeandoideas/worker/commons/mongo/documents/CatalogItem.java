@@ -1,4 +1,4 @@
-package com.debuggeandoideas.worker.batch.mongo.documents;
+package com.debuggeandoideas.worker.commons.mongo.documents;
 
 public record CatalogItem(
         String id,

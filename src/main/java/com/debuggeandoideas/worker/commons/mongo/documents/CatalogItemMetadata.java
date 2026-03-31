@@ -1,4 +1,4 @@
-package com.debuggeandoideas.worker.batch.mongo.documents;
+package com.debuggeandoideas.worker.commons.mongo.documents;
 
 import java.math.BigDecimal;
 import java.util.List;

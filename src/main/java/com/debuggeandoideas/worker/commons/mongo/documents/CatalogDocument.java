@@ -1,4 +1,4 @@
-package com.debuggeandoideas.worker.batch.mongo.documents;
+package com.debuggeandoideas.worker.commons.mongo.documents;
 
 import com.debuggeandoideas.worker.commons.CatalogType;
 import lombok.*;

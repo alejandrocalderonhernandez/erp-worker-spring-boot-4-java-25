@@ -1,7 +1,7 @@
 package com.debuggeandoideas.worker.batch.reades;
 
-import com.debuggeandoideas.worker.batch.mongo.documents.CatalogDocument;
-import com.debuggeandoideas.worker.batch.mongo.repositories.CatalogRepository;
+import com.debuggeandoideas.worker.commons.mongo.documents.CatalogDocument;
+import com.debuggeandoideas.worker.commons.mongo.repositories.CatalogRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.batch.infrastructure.item.data.RepositoryItemReader;
 import org.springframework.batch.infrastructure.item.data.builder.RepositoryItemReaderBuilder;
