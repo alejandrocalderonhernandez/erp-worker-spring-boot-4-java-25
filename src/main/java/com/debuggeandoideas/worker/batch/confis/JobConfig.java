@@ -2,8 +2,8 @@ package com.debuggeandoideas.worker.batch.confis;
 
 import com.debuggeandoideas.worker.batch.dtos.CatalogCacheDto;
 import com.debuggeandoideas.worker.batch.dtos.ProductCacheDto;
-import com.debuggeandoideas.worker.batch.mongo.documents.CatalogDocument;
-import com.debuggeandoideas.worker.batch.mongo.documents.ProductInCatalogDocument;
+import com.debuggeandoideas.worker.commons.mongo.documents.CatalogDocument;
+import com.debuggeandoideas.worker.commons.mongo.documents.ProductInCatalogDocument;
 import com.debuggeandoideas.worker.batch.processors.CatalogCacheProcessor;
 import com.debuggeandoideas.worker.batch.processors.ProductCacheProcessor;
 import com.debuggeandoideas.worker.batch.reades.CatalogMongoReader;

@@ -1,7 +1,7 @@
 package com.debuggeandoideas.worker.batch.processors;
 
 import com.debuggeandoideas.worker.batch.dtos.ProductCacheDto;
-import com.debuggeandoideas.worker.batch.mongo.documents.ProductInCatalogDocument;
+import com.debuggeandoideas.worker.commons.mongo.documents.ProductInCatalogDocument;
 import org.jspecify.annotations.Nullable;
 import org.springframework.batch.infrastructure.item.ItemProcessor;
 import org.springframework.stereotype.Component;

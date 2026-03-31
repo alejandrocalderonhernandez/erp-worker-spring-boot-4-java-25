@@ -2,7 +2,7 @@ package com.debuggeandoideas.worker.batch.processors;
 
 import com.debuggeandoideas.worker.batch.dtos.CatalogCacheDto;
 import com.debuggeandoideas.worker.batch.dtos.ItemsCacheDto;
-import com.debuggeandoideas.worker.batch.mongo.documents.CatalogDocument;
+import com.debuggeandoideas.worker.commons.mongo.documents.CatalogDocument;
 import org.springframework.batch.infrastructure.item.ItemProcessor;
 import org.springframework.stereotype.Component;
 
